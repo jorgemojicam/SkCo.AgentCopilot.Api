@@ -1,0 +1,7 @@
+@SkCo.AgentCopilot.Api_HostAddress = http://localhost:5016
+
+### Generar acciones críticas con IA
+POST {{SkCo.AgentCopilot.Api_HostAddress}}/api/critical-actions/generate
+Accept: application/json
+
+###
